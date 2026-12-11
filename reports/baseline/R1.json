@@ -1,0 +1,22 @@
+{
+  "mode": "recognition",
+  "meta": {
+    "model": "VietOCR vgg_transformer",
+    "items": 7199,
+    "ms_per_item": 49.8093457843078
+  },
+  "metrics": {
+    "samples": 7199,
+    "with_diacritics": {
+      "cer": 0.2228309481216458,
+      "wer": 0.4397281176307394,
+      "word_accuracy": 0.5699402694818725
+    },
+    "without_diacritics": {
+      "cer": 0.1744186046511628,
+      "wer": 0.3073935358579553,
+      "word_accuracy": 0.7016252257257952
+    },
+    "missing_predictions": 0
+  }
+}

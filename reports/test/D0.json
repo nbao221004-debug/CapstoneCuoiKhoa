@@ -1,0 +1,24 @@
+{
+  "mode": "detection",
+  "meta": {
+    "model": "PP-OCRv5_server_det",
+    "items": 500,
+    "ms_per_item": 845.1510792001645
+  },
+  "metrics": {
+    "images": 500,
+    "gt_regions": 10068,
+    "pred_regions": 4830,
+    "detection": {
+      "precision": 0.6445134575569358,
+      "recall": 0.3091974572904251,
+      "hmean": 0.41790844408645456
+    },
+    "end_to_end": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "hmean": 0.0
+    },
+    "min_score": 0.0
+  }
+}

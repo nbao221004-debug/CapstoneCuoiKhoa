@@ -1,0 +1,829 @@
+﻿
+Started: 2026-11-02T15:59:45
+
+=== Tests ===
+Collecting uv
+  Downloading uv-0.13.6-py3-none-win_amd64.whl.metadata (11 kB)
+Requirement already satisfied: pytest==9.1.1 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 1)) (9.1.1)
+Requirement already satisfied: ruff==0.16.9 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 2)) (0.16.9)
+Requirement already satisfied: numpy==2.5.3 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 3)) (2.5.3)
+Requirement already satisfied: pillow==12.3.0 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 4)) (12.3.0)
+Requirement already satisfied: opencv-python-headless==5.0.0.93 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 5)) (5.0.0.93)
+Requirement already satisfied: colorama>=0.4 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (2.3.1)
+Requirement already satisfied: packaging>=22 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (26.3)
+Requirement already satisfied: pluggy<2,>=1.5 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (2.21.0)
+Downloading uv-0.13.6-py3-none-win_amd64.whl (15.3 MB)
+   ---------------------------------------- 15.3/15.3 MB 10.0 MB/s  0:00:01
+Installing collected packages: uv
+Successfully installed uv-0.13.6
+System.Management.Automation.RemoteException
+[notice] A new release of pip is available: 26.2.1 -> 26.2.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+........................................................................ [ 71%]
+.............................                                            [100%]
+101 passed in 0.96s
+
+=== Create Paddle environment ===
+Downloading cpython-3.11.18-windows-x86_64-none (download) (24.0MiB)
+ Downloaded cpython-3.11.18-windows-x86_64-none (download)
+Using CPython 3.11.18
+Creating virtual environment at: .venv-paddle
+Activate with: .venv-paddle\Scripts\activate
+
+=== Install Paddle packages ===
+Using Python 3.11.18 environment at: .venv-paddle
+Resolved 64 packages in 2.09s
+Downloading pandas (10.5MiB)
+Downloading paddlex (2.1MiB)
+Downloading numpy (12.5MiB)
+Downloading pillow (6.9MiB)
+Downloading pydantic-core (2.1MiB)
+Downloading hf-xet (3.7MiB)
+Downloading cryptography (3.6MiB)
+Downloading networkx (2.0MiB)
+Downloading pypdfium2 (3.8MiB)
+Downloading modelscope (5.8MiB)
+Downloading opencv-contrib-python (43.4MiB)
+Downloading pycryptodome (1.6MiB)
+Downloading paddlepaddle (96.9MiB)
+Downloading shapely (1.7MiB)
+Downloading chardet (1.2MiB)
+ Downloaded chardet
+ Downloaded pycryptodome
+ Downloaded shapely
+ Downloaded networkx
+ Downloaded paddlex
+ Downloaded pydantic-core
+ Downloaded cryptography
+ Downloaded hf-xet
+ Downloaded pypdfium2
+ Downloaded modelscope
+ Downloaded pillow
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded opencv-contrib-python
+ Downloaded paddlepaddle
+Prepared 64 packages in 24.53s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 64 packages in 5.38s
+ + aistudio-sdk==0.3.9
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + bce-python-sdk==0.9.79
+ + certifi==2026.10.23
+ + cffi==2.1.1
+ + chardet==7.7.0
+ + charset-normalizer==3.5.2
+ + click==8.5.0
+ + colorama==0.4.6
+ + colorlog==6.12.0
+ + crc32c==2.9.post0
+ + cryptography==50.0.2
+ + filelock==4.2.6
+ + fsspec==2026.9.0
+ + future==1.0.0
+ + h11==0.16.0
+ + hf-xet==1.8.0
+ + httpcore==1.0.9
+ + httpcore2==2.16.0
+ + httpx==0.28.1
+ + httpx2==2.16.0
+ + huggingface-hub==2.4.0
+ + idna==3.20
+ + imagesize==2.0.1
+ + modelscope==1.40.2
+ + modelscope-hub==0.6.1
+ + networkx==3.6.1
+ + numpy==2.3.5
+ + opencv-contrib-python==4.10.0.84
+ + opt-einsum==3.3.0
+ + packaging==26.3
+ + paddleocr==3.5.0
+ + paddlepaddle==3.2.0
+ + paddlex==3.5.2
+ + pandas==3.1.0
+ + pillow==13.0.0
+ + prettytable==3.18.0
+ + protobuf==7.36.2
+ + psutil==7.2.2
+ + py-cpuinfo==9.0.0
+ + pyclipper==1.4.0
+ + pycparser==3.12
+ + pycryptodome==4.2.0
+ + pydantic==2.14.2
+ + pydantic-core==2.50.2
+ + pypdfium2==5.14.0
+ + python-bidi==0.6.12
+ + python-dateutil==4.0.0
+ + pyyaml==6.0.2
+ + requests==2.34.2
+ + ruamel-yaml==0.19.1
+ + safetensors==0.8.0
+ + setuptools==84.2.1
+ + shapely==2.2.0
+ + six==1.17.0
+ + tqdm==4.70.1
+ + truststore==0.10.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.4
+ + tzdata==2026.6
+ + ujson==6.0.0
+ + urllib3==2.8.0
+ + wcwidth==0.9.4
+
+=== Create Torch environment ===
+Using CPython 3.11.18
+Creating virtual environment at: .venv-torch
+Activate with: .venv-torch\Scripts\activate
+
+=== Install Torch packages ===
+Using Python 3.11.18 environment at: .venv-torch
+Resolved 12 packages in 2.68s
+Downloading torchvision (1.5MiB)
+Downloading torch (195.9MiB)
+Downloading sympy (5.9MiB)
+Downloading numpy (15.1MiB)
+ Downloaded torchvision
+ Downloaded numpy
+ Downloaded sympy
+ Downloaded torch
+Prepared 7 packages in 29.81s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 12 packages in 12.99s
+ + filelock==4.2.6
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.4
+ + mpmath==1.3.0
+ + networkx==3.6.1
+ + numpy==1.26.4
+ + pillow==13.0.0
+ + sympy==1.13.1
+ + torch==2.5.1+cpu
+ + torchvision==0.20.1+cpu
+ + typing-extensions==4.16.0
+Using Python 3.11.18 environment at: .venv-torch
+Resolved 46 packages in 3.41s
+   Building gdown==4.4.0
+   Building prefetch-generator==1.0.1
+Downloading opencv-python-headless (37.6MiB)
+Downloading scikit-learn (7.9MiB)
+      Built prefetch-generator==1.0.1
+      Built gdown==4.4.0
+Downloading matplotlib (8.9MiB)
+Downloading scikit-image (11.3MiB)
+Downloading opencv-python (37.7MiB)
+Downloading pillow (2.5MiB)
+Downloading fonttools (1.6MiB)
+Downloading scipy (34.9MiB)
+ Downloaded fonttools
+ Downloaded pillow
+ Downloaded scikit-learn
+ Downloaded matplotlib
+ Downloaded scikit-image
+ Downloaded scipy
+ Downloaded opencv-python-headless
+ Downloaded opencv-python
+Prepared 30 packages in 16.84s
+Uninstalled 1 package in 15ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 42 packages in 2.54s
+ + albumentations==1.4.2
+ + beautifulsoup4==4.15.0
+ + certifi==2026.10.23
+ + charset-normalizer==3.5.2
+ + cloudpickle==3.1.2
+ + colorama==0.4.6
+ + contourpy==1.3.3
+ + cycler==0.12.1
+ + einops==0.2.0
+ + fonttools==4.68.0
+ + gdown==4.4.0
+ + idna==3.20
+ + imageio==2.38.1
+ + imgaug==0.4.0
+ + joblib==1.6.0
+ + kiwisolver==1.5.1
+ + lazy-loader==0.6
+ + lmdb==3.0.0
+ + matplotlib==3.11.2
+ + narwhals==2.28.0
+ + opencv-python==4.11.0.86
+ + opencv-python-headless==4.11.0.86
+ + packaging==26.3
+ - pillow==13.0.0
+ + pillow==10.2.0
+ + prefetch-generator==1.0.1
+ + pyparsing==3.3.3
+ + pysocks==1.7.1
+ + python-dateutil==4.0.0
+ + pyyaml==6.0.3
+ + requests==2.34.2
+ + scikit-image==0.26.0
+ + scikit-learn==1.9.1
+ + scipy==1.17.1
+ + shapely==2.2.0
+ + six==1.17.0
+ + soupsieve==3.0.4
+ + threadpoolctl==3.7.0
+ + tifffile==2026.3.3
+ + tqdm==4.70.1
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + vietocr==0.3.13
+
+=== D0 PP-OCRv5 detection ===
+[33mConnectivity check to the model hoster has been skipped because `PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK` is enabled.[0m
+[32mUsing official model (PP-OCRv5_server_det), the model files will be automatically downloaded and saved in `C:\Users\Ngoc Bao\.paddlex\official_models\PP-OCRv5_server_det`.[0m
+System.Management.Automation.RemoteException
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|ΓûêΓûï        | 1/6 [00:00<00:02,  2.00it/s]
+Fetching 6 files:  33%|ΓûêΓûêΓûêΓûÄ      | 2/6 [00:00<00:01,  2.09it/s]
+Fetching 6 files: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 6/6 [00:11<00:00,  2.07s/it]
+Fetching 6 files: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 6/6 [00:11<00:00,  1.86s/it]
+INFO: Could not find files for the given pattern(s).
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-paddle\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1102 16:02:28.705744 22552 onednn_context.cc:81] oneDNN v3.6.2
+PP-OCRv5_server_det: 200 done, 100 left
+{
+  "mode": "detection",
+  "meta": {
+    "model": "PP-OCRv5_server_det",
+    "items": 300,
+    "ms_per_item": 1259.7835830002925
+  },
+  "metrics": {
+    "images": 300,
+    "gt_regions": 7199,
+    "pred_regions": 3249,
+    "detection": {
+      "precision": 0.585103108648815,
+      "recall": 0.264064453396305,
+      "hmean": 0.3638973966309341
+    },
+    "end_to_end": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "hmean": 0.0
+    }
+  }
+}
+
+=== R2 PP-OCRv5 latin recognition ===
+[33mConnectivity check to the model hoster has been skipped because `PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK` is enabled.[0m
+[32mUsing official model (latin_PP-OCRv5_mobile_rec), the model files will be automatically downloaded and saved in `C:\Users\Ngoc Bao\.paddlex\official_models\latin_PP-OCRv5_mobile_rec`.[0m
+System.Management.Automation.RemoteException
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|ΓûêΓûï        | 1/6 [00:00<00:02,  2.24it/s]
+Fetching 6 files:  33%|ΓûêΓûêΓûêΓûÄ      | 2/6 [00:00<00:01,  3.14it/s]
+Fetching 6 files:  67%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûï   | 4/6 [00:00<00:00,  5.40it/s]
+Fetching 6 files: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 6/6 [00:03<00:00,  1.51it/s]
+Fetching 6 files: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 6/6 [00:03<00:00,  1.83it/s]
+INFO: Could not find files for the given pattern(s).
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-paddle\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1102 16:09:21.161206  7932 onednn_context.cc:81] oneDNN v3.6.2
+latin_PP-OCRv5_mobile_rec: 200 done, 6999 left
+latin_PP-OCRv5_mobile_rec: 400 done, 6799 left
+latin_PP-OCRv5_mobile_rec: 600 done, 6599 left
+latin_PP-OCRv5_mobile_rec: 800 done, 6399 left
+latin_PP-OCRv5_mobile_rec: 1000 done, 6199 left
+latin_PP-OCRv5_mobile_rec: 1200 done, 5999 left
+latin_PP-OCRv5_mobile_rec: 1400 done, 5799 left
+latin_PP-OCRv5_mobile_rec: 1600 done, 5599 left
+latin_PP-OCRv5_mobile_rec: 1800 done, 5399 left
+latin_PP-OCRv5_mobile_rec: 2000 done, 5199 left
+latin_PP-OCRv5_mobile_rec: 2200 done, 4999 left
+latin_PP-OCRv5_mobile_rec: 2400 done, 4799 left
+latin_PP-OCRv5_mobile_rec: 2600 done, 4599 left
+latin_PP-OCRv5_mobile_rec: 2800 done, 4399 left
+latin_PP-OCRv5_mobile_rec: 3000 done, 4199 left
+latin_PP-OCRv5_mobile_rec: 3200 done, 3999 left
+latin_PP-OCRv5_mobile_rec: 3400 done, 3799 left
+latin_PP-OCRv5_mobile_rec: 3600 done, 3599 left
+latin_PP-OCRv5_mobile_rec: 3800 done, 3399 left
+latin_PP-OCRv5_mobile_rec: 4000 done, 3199 left
+latin_PP-OCRv5_mobile_rec: 4200 done, 2999 left
+latin_PP-OCRv5_mobile_rec: 4400 done, 2799 left
+latin_PP-OCRv5_mobile_rec: 4600 done, 2599 left
+latin_PP-OCRv5_mobile_rec: 4800 done, 2399 left
+latin_PP-OCRv5_mobile_rec: 5000 done, 2199 left
+latin_PP-OCRv5_mobile_rec: 5200 done, 1999 left
+latin_PP-OCRv5_mobile_rec: 5400 done, 1799 left
+latin_PP-OCRv5_mobile_rec: 5600 done, 1599 left
+latin_PP-OCRv5_mobile_rec: 5800 done, 1399 left
+latin_PP-OCRv5_mobile_rec: 6000 done, 1199 left
+latin_PP-OCRv5_mobile_rec: 6200 done, 999 left
+latin_PP-OCRv5_mobile_rec: 6400 done, 799 left
+latin_PP-OCRv5_mobile_rec: 6600 done, 599 left
+latin_PP-OCRv5_mobile_rec: 6800 done, 399 left
+latin_PP-OCRv5_mobile_rec: 7000 done, 199 left
+{
+  "mode": "recognition",
+  "meta": {
+    "model": "latin_PP-OCRv5_mobile_rec",
+    "items": 7199,
+    "ms_per_item": 342.45219381843077
+  },
+  "metrics": {
+    "samples": 7199,
+    "with_diacritics": {
+      "cer": 0.2201103160405486,
+      "wer": 0.5819114995144957,
+      "word_accuracy": 0.4300597305181275
+    },
+    "without_diacritics": {
+      "cer": 0.10457662492546213,
+      "wer": 0.25384935497295047,
+      "word_accuracy": 0.758577580219475
+    },
+    "missing_predictions": 0
+  }
+}
+
+=== R0 VietOCR vgg_seq2seq ===
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\src\infer\run_vietocr.py", line 43, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\src\infer\run_vietocr.py", line 31, in main
+    predictor = load_predictor(args.model)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\src\infer\run_vietocr.py", line 15, in load_predictor
+    from vietocr.tool.config import Cfg
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\config.py", line 2, in <module>
+    from vietocr.tool.utils import download_config
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\utils.py", line 2, in <module>
+    import gdown
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py", line 3, in <module>
+    import pkg_resources
+ModuleNotFoundError: No module named 'pkg_resources'
+
+=== R1 VietOCR vgg_transformer ===
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\src\infer\run_vietocr.py", line 43, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\src\infer\run_vietocr.py", line 31, in main
+    predictor = load_predictor(args.model)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\src\infer\run_vietocr.py", line 15, in load_predictor
+    from vietocr.tool.config import Cfg
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\config.py", line 2, in <module>
+    from vietocr.tool.utils import download_config
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\utils.py", line 2, in <module>
+    import gdown
+  File "D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py", line 3, in <module>
+    import pkg_resources
+ModuleNotFoundError: No module named 'pkg_resources'
+
+=== Baseline table ===
+# Baseline tr├¬n validation
+
+| M├ú | Model | Precision % | Recall % | H-mean % | ms/ß║únh (CPU) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| D0 | PP-OCRv5_server_det | 58.51 | 26.41 | 36.39 | 1260 |
+
+| M├ú | Model | CER % | WER % | ─É├║ng cß║ú tß╗½ % | CER bß╗Å dß║Ñu % | ms/crop (CPU) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| R2 | latin_PP-OCRv5_mobile_rec | 22.01 | 58.19 | 43.01 | 10.46 | 342 |
+
+
+=== Summary ===
+Tests : OK in 0.1 min
+Create Paddle environment : OK in 0.1 min
+Install Paddle packages : OK in 0.6 min
+Create Torch environment : OK in 0 min
+Install Torch packages : OK in 1.2 min
+D0 PP-OCRv5 detection : OK in 7.6 min
+R2 PP-OCRv5 latin recognition : OK in 41.2 min
+R0 VietOCR vgg_seq2seq : FAILED with exit code 1 after 0 min
+R1 VietOCR vgg_transformer : FAILED with exit code 1 after 0 min
+Baseline table : OK in 0 min
+Finished: 2026-11-02T16:50:29
+
+Started: 2026-11-03T11:59:15
+
+=== Tests ===
+Requirement already satisfied: uv in .\.venv\Lib\site-packages (0.13.6)
+Requirement already satisfied: pytest==9.1.1 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 1)) (9.1.1)
+Requirement already satisfied: ruff==0.16.9 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 2)) (0.16.9)
+Requirement already satisfied: numpy==2.5.3 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 3)) (2.5.3)
+Requirement already satisfied: pillow==12.3.0 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 4)) (12.3.0)
+Requirement already satisfied: opencv-python-headless==5.0.0.93 in .\.venv\Lib\site-packages (from -r requirements-dev.txt (line 5)) (5.0.0.93)
+Requirement already satisfied: colorama>=0.4 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (2.3.1)
+Requirement already satisfied: packaging>=22 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (26.3)
+Requirement already satisfied: pluggy<2,>=1.5 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in .\.venv\Lib\site-packages (from pytest==9.1.1->-r requirements-dev.txt (line 1)) (2.21.0)
+System.Management.Automation.RemoteException
+[notice] A new release of pip is available: 26.2.1 -> 26.2.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+........................................................................ [ 71%]
+.............................                                            [100%]
+101 passed in 1.99s
+
+=== Create Paddle environment ===
+already done, skipped
+
+=== Install Paddle packages ===
+already done, skipped
+
+=== Create Torch environment ===
+already done, skipped
+
+=== Install Torch packages ===
+already done, skipped
+
+=== Repair Torch environment ===
+Using Python 3.11.18 environment at: .venv-torch
+Resolved 1 package in 686ms
+Downloading setuptools (1.0MiB)
+ Downloaded setuptools
+Prepared 1 package in 480ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 270ms
+ + setuptools==80.10.2
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py:3: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+vietocr import ok
+
+=== D0 PP-OCRv5 detection ===
+already done, skipped
+
+=== R2 PP-OCRv5 latin recognition ===
+already done, skipped
+
+=== R0 VietOCR vgg_seq2seq ===
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py:3: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+System.Management.Automation.RemoteException
+0it [00:00, ?it/s]
+32it [00:00, 287.15it/s]
+102it [00:00, 449.95it/s]
+220it [00:00, 700.38it/s]
+318it [00:00, 799.09it/s]
+478it [00:00, 1062.20it/s]
+588it [00:00, 943.56it/s] 
+788it [00:00, 1209.20it/s]
+913it [00:00, 1084.46it/s]
+1036it [00:01, 1122.11it/s]
+1158it [00:01, 1134.41it/s]
+1316it [00:01, 1123.46it/s]
+1474it [00:01, 1208.54it/s]
+1660it [00:01, 1379.58it/s]
+1802it [00:01, 1311.66it/s]
+1950it [00:01, 1317.83it/s]
+2084it [00:01, 1232.27it/s]
+2210it [00:02, 1155.14it/s]
+2355it [00:02, 1193.11it/s]
+2504it [00:02, 1235.61it/s]
+2686it [00:02, 1285.12it/s]
+2864it [00:02, 1414.54it/s]
+3008it [00:02, 1205.77it/s]
+3180it [00:02, 1298.85it/s]
+3344it [00:02, 1274.86it/s]
+3476it [00:03, 1180.56it/s]
+3624it [00:03, 1221.26it/s]
+3796it [00:03, 1214.26it/s]
+3960it [00:03, 1287.34it/s]
+4120it [00:03, 1278.07it/s]
+4250it [00:03, 1039.20it/s]
+4546it [00:03, 1438.92it/s]
+4704it [00:04, 1186.66it/s]
+4920it [00:04, 1319.80it/s]
+5065it [00:04, 1103.54it/s]
+5189it [00:04, 1051.50it/s]
+5430it [00:04, 1272.11it/s]
+5618it [00:04, 1277.44it/s]
+5782it [00:04, 1334.25it/s]
+5922it [00:05, 1180.51it/s]
+6128it [00:05, 1350.30it/s]
+6271it [00:05, 1360.43it/s]
+6413it [00:05, 1135.04it/s]
+6614it [00:05, 1170.92it/s]
+6886it [00:05, 1489.25it/s]
+7047it [00:05, 1333.14it/s]
+7240it [00:05, 1434.21it/s]
+7393it [00:06, 1320.45it/s]
+7564it [00:06, 1377.69it/s]
+7708it [00:06, 1257.59it/s]
+7876it [00:06, 1324.82it/s]
+8013it [00:06, 1087.57it/s]
+8224it [00:06, 1288.29it/s]
+8364it [00:06, 1280.65it/s]
+8556it [00:06, 1426.24it/s]
+8706it [00:07, 1327.83it/s]
+8862it [00:07, 1349.68it/s]
+9002it [00:07, 1274.32it/s]
+9162it [00:07, 1324.05it/s]
+9304it [00:07, 1166.42it/s]
+9520it [00:07, 1373.46it/s]
+9664it [00:07, 1253.68it/s]
+9848it [00:07, 1376.11it/s]
+9992it [00:08, 1340.10it/s]
+10130it [00:08, 1260.94it/s]
+10259it [00:08, 1232.86it/s]
+10385it [00:08, 1104.31it/s]
+10562it [00:08, 1271.71it/s]
+10695it [00:08, 1223.52it/s]
+10882it [00:08, 1273.01it/s]
+10935it [00:08, 1235.11it/s]
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\predictor.py:20: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(weights, map_location=torch.device(device)))
+VietOCR vgg_seq2seq: 200 done, 6999 left
+VietOCR vgg_seq2seq: 400 done, 6799 left
+VietOCR vgg_seq2seq: 600 done, 6599 left
+VietOCR vgg_seq2seq: 800 done, 6399 left
+VietOCR vgg_seq2seq: 1000 done, 6199 left
+VietOCR vgg_seq2seq: 1200 done, 5999 left
+VietOCR vgg_seq2seq: 1400 done, 5799 left
+VietOCR vgg_seq2seq: 1600 done, 5599 left
+VietOCR vgg_seq2seq: 1800 done, 5399 left
+VietOCR vgg_seq2seq: 2000 done, 5199 left
+VietOCR vgg_seq2seq: 2200 done, 4999 left
+VietOCR vgg_seq2seq: 2400 done, 4799 left
+VietOCR vgg_seq2seq: 2600 done, 4599 left
+VietOCR vgg_seq2seq: 2800 done, 4399 left
+VietOCR vgg_seq2seq: 3000 done, 4199 left
+VietOCR vgg_seq2seq: 3200 done, 3999 left
+VietOCR vgg_seq2seq: 3400 done, 3799 left
+VietOCR vgg_seq2seq: 3600 done, 3599 left
+VietOCR vgg_seq2seq: 3800 done, 3399 left
+VietOCR vgg_seq2seq: 4000 done, 3199 left
+VietOCR vgg_seq2seq: 4200 done, 2999 left
+VietOCR vgg_seq2seq: 4400 done, 2799 left
+VietOCR vgg_seq2seq: 4600 done, 2599 left
+VietOCR vgg_seq2seq: 4800 done, 2399 left
+VietOCR vgg_seq2seq: 5000 done, 2199 left
+VietOCR vgg_seq2seq: 5200 done, 1999 left
+VietOCR vgg_seq2seq: 5400 done, 1799 left
+VietOCR vgg_seq2seq: 5600 done, 1599 left
+VietOCR vgg_seq2seq: 5800 done, 1399 left
+VietOCR vgg_seq2seq: 6000 done, 1199 left
+VietOCR vgg_seq2seq: 6200 done, 999 left
+VietOCR vgg_seq2seq: 6400 done, 799 left
+VietOCR vgg_seq2seq: 6600 done, 599 left
+VietOCR vgg_seq2seq: 6800 done, 399 left
+VietOCR vgg_seq2seq: 7000 done, 199 left
+{
+  "mode": "recognition",
+  "meta": {
+    "model": "VietOCR vgg_seq2seq",
+    "items": 7199,
+    "ms_per_item": 29.639505306334318
+  },
+  "metrics": {
+    "samples": 7199,
+    "with_diacritics": {
+      "cer": 0.22637149672033394,
+      "wer": 0.4491607712581495,
+      "word_accuracy": 0.559244339491596
+    },
+    "without_diacritics": {
+      "cer": 0.17173524150268335,
+      "wer": 0.2985157442086281,
+      "word_accuracy": 0.7098208084456175
+    },
+    "missing_predictions": 0
+  }
+}
+
+=== R1 VietOCR vgg_transformer ===
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py:3: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\torch\nn\modules\transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  warnings.warn(
+System.Management.Automation.RemoteException
+0it [00:00, ?it/s]
+20it [00:00, 197.11it/s]
+116it [00:00, 628.90it/s]
+216it [00:00, 793.27it/s]
+296it [00:00, 734.56it/s]
+436it [00:00, 952.94it/s]
+533it [00:00, 823.92it/s]
+710it [00:00, 1089.06it/s]
+825it [00:00, 1027.54it/s]
+1007it [00:01, 1244.05it/s]
+1138it [00:01, 1139.55it/s]
+1258it [00:01, 1138.81it/s]
+1412it [00:01, 1166.83it/s]
+1560it [00:01, 1249.65it/s]
+1752it [00:01, 1429.54it/s]
+1899it [00:01, 1250.67it/s]
+2035it [00:01, 1277.97it/s]
+2214it [00:01, 1414.35it/s]
+2361it [00:02, 1168.27it/s]
+2544it [00:02, 1275.57it/s]
+2716it [00:02, 1281.60it/s]
+2906it [00:02, 1432.67it/s]
+3057it [00:02, 1380.11it/s]
+3200it [00:02, 1209.03it/s]
+3328it [00:02, 1189.54it/s]
+3506it [00:03, 1199.28it/s]
+3706it [00:03, 1387.34it/s]
+3851it [00:03, 1010.44it/s]
+4026it [00:03, 1080.67it/s]
+4148it [00:03, 1101.08it/s]
+4310it [00:03, 1194.25it/s]
+4518it [00:03, 1411.19it/s]
+4670it [00:03, 1384.17it/s]
+4816it [00:04, 1353.86it/s]
+4957it [00:04, 1319.42it/s]
+5102it [00:04, 1348.06it/s]
+5240it [00:04, 1070.83it/s]
+5440it [00:04, 1284.13it/s]
+5634it [00:04, 1448.70it/s]
+5791it [00:04, 1263.61it/s]
+5984it [00:04, 1413.06it/s]
+6137it [00:05, 1283.67it/s]
+6275it [00:05, 1256.77it/s]
+6432it [00:05, 1335.63it/s]
+6572it [00:05, 1254.59it/s]
+6703it [00:05, 1190.04it/s]
+6832it [00:05, 1213.49it/s]
+7020it [00:05, 1219.45it/s]
+7218it [00:05, 1402.22it/s]
+7363it [00:06, 1235.10it/s]
+7493it [00:06, 1197.85it/s]
+7718it [00:06, 1462.69it/s]
+7872it [00:06, 1409.22it/s]
+8019it [00:06, 1241.70it/s]
+8158it [00:06, 1276.68it/s]
+8306it [00:06, 1260.91it/s]
+8472it [00:06, 1299.42it/s]
+8605it [00:07, 1233.15it/s]
+8731it [00:07, 1170.13it/s]
+8902it [00:07, 1308.73it/s]
+9036it [00:07, 1194.93it/s]
+9159it [00:07, 1184.06it/s]
+9298it [00:07, 1193.88it/s]
+9436it [00:07, 1236.91it/s]
+9618it [00:07, 1389.62it/s]
+9760it [00:07, 1341.06it/s]
+9896it [00:08, 1275.65it/s]
+10026it [00:08, 1203.54it/s]
+10206it [00:08, 1243.08it/s]
+10406it [00:08, 1436.55it/s]
+10554it [00:08, 1259.85it/s]
+10696it [00:08, 1298.49it/s]
+10831it [00:08, 1183.93it/s]
+10954it [00:08, 1187.36it/s]
+11124it [00:08, 1307.09it/s]
+11259it [00:09, 1124.25it/s]
+11434it [00:09, 1022.92it/s]
+11600it [00:09, 1154.73it/s]
+11725it [00:09, 860.14it/s] 
+11908it [00:09, 936.36it/s]
+12014it [00:10, 815.32it/s]
+12126it [00:10, 441.38it/s]
+12195it [00:11, 331.12it/s]
+12324it [00:11, 436.49it/s]
+12476it [00:11, 529.04it/s]
+12744it [00:11, 850.28it/s]
+12879it [00:11, 803.46it/s]
+12995it [00:11, 819.80it/s]
+13106it [00:11, 874.87it/s]
+13226it [00:12, 937.92it/s]
+13342it [00:12, 903.17it/s]
+13480it [00:12, 939.95it/s]
+13636it [00:12, 998.23it/s]
+13850it [00:12, 1257.57it/s]
+13986it [00:12, 1207.65it/s]
+14114it [00:12, 1225.66it/s]
+14242it [00:12, 1160.67it/s]
+14362it [00:12, 1151.30it/s]
+14532it [00:13, 1297.01it/s]
+14666it [00:13, 1296.86it/s]
+14799it [00:13, 1158.03it/s]
+14919it [00:13, 960.49it/s] 
+15059it [00:13, 1062.03it/s]
+15174it [00:13, 1063.77it/s]
+15310it [00:13, 998.89it/s] 
+15486it [00:13, 1185.60it/s]
+15628it [00:14, 1188.86it/s]
+15753it [00:14, 1203.50it/s]
+15924it [00:14, 1338.74it/s]
+16062it [00:14, 1192.12it/s]
+16188it [00:14, 1129.60it/s]
+16396it [00:14, 1374.31it/s]
+16541it [00:14, 1342.84it/s]
+16680it [00:14, 1161.60it/s]
+16804it [00:15, 1105.33it/s]
+16982it [00:15, 1157.69it/s]
+17174it [00:15, 1336.92it/s]
+17314it [00:15, 1268.74it/s]
+17446it [00:15, 1223.53it/s]
+17594it [00:15, 1101.90it/s]
+17774it [00:15, 1160.48it/s]
+17952it [00:15, 1284.54it/s]
+18085it [00:16, 1237.68it/s]
+18268it [00:16, 1329.33it/s]
+18458it [00:16, 1467.37it/s]
+18533it [00:16, 1129.42it/s]
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\predictor.py:20: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(weights, map_location=torch.device(device)))
+VietOCR vgg_transformer: 200 done, 6999 left
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\translate.py:115: RuntimeWarning: invalid value encountered in divide
+  char_probs = np.sum(char_probs, axis=-1)/(char_probs>0).sum(-1)
+VietOCR vgg_transformer: 400 done, 6799 left
+VietOCR vgg_transformer: 600 done, 6599 left
+VietOCR vgg_transformer: 800 done, 6399 left
+VietOCR vgg_transformer: 1000 done, 6199 left
+VietOCR vgg_transformer: 1200 done, 5999 left
+VietOCR vgg_transformer: 1400 done, 5799 left
+VietOCR vgg_transformer: 1600 done, 5599 left
+VietOCR vgg_transformer: 1800 done, 5399 left
+VietOCR vgg_transformer: 2000 done, 5199 left
+VietOCR vgg_transformer: 2200 done, 4999 left
+VietOCR vgg_transformer: 2400 done, 4799 left
+VietOCR vgg_transformer: 2600 done, 4599 left
+VietOCR vgg_transformer: 2800 done, 4399 left
+VietOCR vgg_transformer: 3000 done, 4199 left
+VietOCR vgg_transformer: 3200 done, 3999 left
+VietOCR vgg_transformer: 3400 done, 3799 left
+VietOCR vgg_transformer: 3600 done, 3599 left
+VietOCR vgg_transformer: 3800 done, 3399 left
+VietOCR vgg_transformer: 4000 done, 3199 left
+VietOCR vgg_transformer: 4200 done, 2999 left
+VietOCR vgg_transformer: 4400 done, 2799 left
+VietOCR vgg_transformer: 4600 done, 2599 left
+VietOCR vgg_transformer: 4800 done, 2399 left
+VietOCR vgg_transformer: 5000 done, 2199 left
+VietOCR vgg_transformer: 5200 done, 1999 left
+VietOCR vgg_transformer: 5400 done, 1799 left
+VietOCR vgg_transformer: 5600 done, 1599 left
+VietOCR vgg_transformer: 5800 done, 1399 left
+VietOCR vgg_transformer: 6000 done, 1199 left
+VietOCR vgg_transformer: 6200 done, 999 left
+VietOCR vgg_transformer: 6400 done, 799 left
+VietOCR vgg_transformer: 6600 done, 599 left
+VietOCR vgg_transformer: 6800 done, 399 left
+VietOCR vgg_transformer: 7000 done, 199 left
+{
+  "mode": "recognition",
+  "meta": {
+    "model": "VietOCR vgg_transformer",
+    "items": 7199,
+    "ms_per_item": 49.8093457843078
+  },
+  "metrics": {
+    "samples": 7199,
+    "with_diacritics": {
+      "cer": 0.2228309481216458,
+      "wer": 0.4397281176307394,
+      "word_accuracy": 0.5699402694818725
+    },
+    "without_diacritics": {
+      "cer": 0.1744186046511628,
+      "wer": 0.3073935358579553,
+      "word_accuracy": 0.7016252257257952
+    },
+    "missing_predictions": 0
+  }
+}
+
+=== Baseline table ===
+# Baseline tr├¬n validation
+
+| M├ú | Model | Precision % | Recall % | H-mean % | ms/ß║únh (CPU) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| D0 | PP-OCRv5_server_det | 58.51 | 26.41 | 36.39 | 1260 |
+
+| M├ú | Model | CER % | WER % | ─É├║ng cß║ú tß╗½ % | CER bß╗Å dß║Ñu % | ms/crop (CPU) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| R0 | VietOCR vgg_seq2seq | 22.64 | 44.92 | 55.92 | 17.17 | 30 |
+| R1 | VietOCR vgg_transformer | 22.28 | 43.97 | 56.99 | 17.44 | 50 |
+| R2 | latin_PP-OCRv5_mobile_rec | 22.01 | 58.19 | 43.01 | 10.46 | 342 |
+
+
+=== Summary ===
+Tests : OK in 0.1 min
+Create Paddle environment : skipped, already done
+Install Paddle packages : skipped, already done
+Create Torch environment : skipped, already done
+Install Torch packages : skipped, already done
+Repair Torch environment : OK in 0.5 min
+D0 PP-OCRv5 detection : skipped, already done
+R2 PP-OCRv5 latin recognition : skipped, already done
+R0 VietOCR vgg_seq2seq : OK in 3.8 min
+R1 VietOCR vgg_transformer : OK in 6.4 min
+Baseline table : OK in 0 min
+Finished: 2026-11-03T12:10:06

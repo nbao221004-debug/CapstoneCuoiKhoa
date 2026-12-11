@@ -1,0 +1,333 @@
+{
+  "splits": {
+    "train": [
+      {
+        "image": "im0035.jpg",
+        "orientation": 8,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          2445,
+          1729
+        ],
+        "fits_stored": true,
+        "fits_oriented": true
+      },
+      {
+        "image": "im0102.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          2447,
+          2531
+        ],
+        "fits_stored": false,
+        "fits_oriented": true
+      },
+      {
+        "image": "im0211.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          2881,
+          2073
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im0212.jpg",
+        "orientation": 8,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          2672,
+          2441
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im0219.jpg",
+        "orientation": 8,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          3261,
+          2447
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im0280.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          3263,
+          2446
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im0286.jpg",
+        "orientation": 6,
+        "stored_size": [
+          4608,
+          3456
+        ],
+        "oriented_size": [
+          3456,
+          4608
+        ],
+        "label_max": [
+          4183,
+          3306
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im0345.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          1382,
+          1955
+        ],
+        "fits_stored": true,
+        "fits_oriented": true
+      },
+      {
+        "image": "im0358.jpg",
+        "orientation": 6,
+        "stored_size": [
+          4608,
+          3456
+        ],
+        "oriented_size": [
+          3456,
+          4608
+        ],
+        "label_max": [
+          3416,
+          2248
+        ],
+        "fits_stored": true,
+        "fits_oriented": true
+      },
+      {
+        "image": "im0389.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          2469,
+          1927
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im0844.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          2408,
+          657
+        ],
+        "fits_stored": true,
+        "fits_oriented": true
+      },
+      {
+        "image": "im0983.jpg",
+        "orientation": 0,
+        "stored_size": [
+          700,
+          532
+        ],
+        "oriented_size": [
+          700,
+          532
+        ],
+        "label_max": [
+          579,
+          518
+        ],
+        "fits_stored": true,
+        "fits_oriented": true
+      },
+      {
+        "image": "im1074.jpg",
+        "orientation": 6,
+        "stored_size": [
+          4608,
+          3456
+        ],
+        "oriented_size": [
+          3456,
+          4608
+        ],
+        "label_max": [
+          3429,
+          2530
+        ],
+        "fits_stored": true,
+        "fits_oriented": true
+      }
+    ],
+    "val": [
+      {
+        "image": "im1318.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          3176,
+          2448
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im1319.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          3263,
+          2447
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im1371.jpg",
+        "orientation": 8,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          3252,
+          2448
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im1383.jpg",
+        "orientation": 6,
+        "stored_size": [
+          3264,
+          2448
+        ],
+        "oriented_size": [
+          2448,
+          3264
+        ],
+        "label_max": [
+          3211,
+          1980
+        ],
+        "fits_stored": true,
+        "fits_oriented": false
+      },
+      {
+        "image": "im1448.jpg",
+        "orientation": 0,
+        "stored_size": [
+          2425,
+          1652
+        ],
+        "oriented_size": [
+          2425,
+          1652
+        ],
+        "label_max": [
+          2328,
+          1336
+        ],
+        "fits_stored": true,
+        "fits_oriented": true
+      }
+    ],
+    "test": []
+  }
+}

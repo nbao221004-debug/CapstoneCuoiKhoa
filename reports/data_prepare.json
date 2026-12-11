@@ -1,0 +1,27 @@
+{
+  "splits": {
+    "train": {
+      "detection_regions": 35076,
+      "images": 1200,
+      "images_with_exif_rotation": 12,
+      "recognition_bad_text_skipped": 18,
+      "recognition_crops": 25765,
+      "regions": 35094,
+      "regions_ignored": 9300,
+      "regions_invalid_polygon_skipped": 18
+    },
+    "val": {
+      "detection_regions": 8733,
+      "images": 300,
+      "images_with_exif_rotation": 4,
+      "recognition_bad_text_skipped": 19,
+      "recognition_crops": 7199,
+      "regions": 8737,
+      "regions_ignored": 1517,
+      "regions_invalid_polygon_skipped": 4
+    }
+  },
+  "charset_size_train": 226,
+  "val_chars_not_in_train": 1,
+  "test_included": false
+}

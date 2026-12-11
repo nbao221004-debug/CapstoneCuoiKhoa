@@ -1,0 +1,325 @@
+﻿
+Started: 2026-12-10T15:01:57
+
+=== Tests === 2026-12-10T15:01:57
+........................................................................ [ 47%]
+........................................................................ [ 94%]
+........                                                                 [100%]
+152 passed, 2 skipped in 1.85s
+
+=== Prepare test split === 2026-12-10T15:02:01
+{
+  "splits": {
+    "test": {
+      "detection_regions": 12253,
+      "images": 500,
+      "images_with_exif_rotation": 0,
+      "recognition_bad_text_skipped": 18,
+      "recognition_crops": 10068,
+      "regions": 12253,
+      "regions_ignored": 2167
+    }
+  },
+  "test_included": true
+}
+
+=== E1 end to end (D1 + R3) === 2026-12-10T15:02:29
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py:3: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\torch\nn\modules\transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  warnings.warn(
+E1 D1 + R3: 20 done, 480 left
+E1 D1 + R3: 40 done, 460 left
+E1 D1 + R3: 60 done, 440 left
+E1 D1 + R3: 80 done, 420 left
+E1 D1 + R3: 100 done, 400 left
+E1 D1 + R3: 120 done, 380 left
+E1 D1 + R3: 140 done, 360 left
+E1 D1 + R3: 160 done, 340 left
+E1 D1 + R3: 180 done, 320 left
+E1 D1 + R3: 200 done, 300 left
+E1 D1 + R3: 220 done, 280 left
+E1 D1 + R3: 240 done, 260 left
+E1 D1 + R3: 260 done, 240 left
+E1 D1 + R3: 280 done, 220 left
+E1 D1 + R3: 300 done, 200 left
+E1 D1 + R3: 320 done, 180 left
+E1 D1 + R3: 340 done, 160 left
+E1 D1 + R3: 360 done, 140 left
+E1 D1 + R3: 380 done, 120 left
+E1 D1 + R3: 400 done, 100 left
+E1 D1 + R3: 420 done, 80 left
+E1 D1 + R3: 440 done, 60 left
+E1 D1 + R3: 460 done, 40 left
+E1 D1 + R3: 480 done, 20 left
+E1 D1 + R3: 500 done, 0 left
+{
+  "mode": "detection",
+  "meta": {
+    "model": "E1 D1 + R3",
+    "items": 500,
+    "ms_per_item": 1729.6356672000982
+  },
+  "metrics": {
+    "images": 500,
+    "gt_regions": 10068,
+    "pred_regions": 8011,
+    "detection": {
+      "precision": 0.9333416552240669,
+      "recall": 0.7426499801350814,
+      "hmean": 0.8271475192211959
+    },
+    "end_to_end": {
+      "precision": 0.7889152415428785,
+      "recall": 0.6277314263011522,
+      "hmean": 0.699153714254107
+    },
+    "min_score": 0.65
+  }
+}
+{
+  "mode": "e2e",
+  "meta": {
+    "model": "E1 D1 + R3",
+    "items": 500,
+    "ms_per_item": 1729.6356672000982
+  },
+  "metrics": {
+    "images": 500,
+    "gt_regions": 10068,
+    "pred_regions": 8011,
+    "detection": {
+      "precision": 0.9333416552240669,
+      "recall": 0.7426499801350814,
+      "hmean": 0.8271475192211959
+    },
+    "end_to_end": {
+      "precision": 0.7889152415428785,
+      "recall": 0.6277314263011522,
+      "hmean": 0.699153714254107
+    },
+    "min_score": 0.65
+  }
+}
+
+=== R3 recognition on test crops === 2026-12-10T15:17:30
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py:3: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\torch\nn\modules\transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  warnings.warn(
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\predictor.py:20: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(weights, map_location=torch.device(device)))
+VietOCR vgg_transformer fine-tuned: 200 done, 9868 left
+VietOCR vgg_transformer fine-tuned: 400 done, 9668 left
+VietOCR vgg_transformer fine-tuned: 600 done, 9468 left
+VietOCR vgg_transformer fine-tuned: 800 done, 9268 left
+VietOCR vgg_transformer fine-tuned: 1000 done, 9068 left
+VietOCR vgg_transformer fine-tuned: 1200 done, 8868 left
+VietOCR vgg_transformer fine-tuned: 1400 done, 8668 left
+VietOCR vgg_transformer fine-tuned: 1600 done, 8468 left
+VietOCR vgg_transformer fine-tuned: 1800 done, 8268 left
+VietOCR vgg_transformer fine-tuned: 2000 done, 8068 left
+VietOCR vgg_transformer fine-tuned: 2200 done, 7868 left
+VietOCR vgg_transformer fine-tuned: 2400 done, 7668 left
+VietOCR vgg_transformer fine-tuned: 2600 done, 7468 left
+VietOCR vgg_transformer fine-tuned: 2800 done, 7268 left
+VietOCR vgg_transformer fine-tuned: 3000 done, 7068 left
+VietOCR vgg_transformer fine-tuned: 3200 done, 6868 left
+VietOCR vgg_transformer fine-tuned: 3400 done, 6668 left
+VietOCR vgg_transformer fine-tuned: 3600 done, 6468 left
+VietOCR vgg_transformer fine-tuned: 3800 done, 6268 left
+VietOCR vgg_transformer fine-tuned: 4000 done, 6068 left
+VietOCR vgg_transformer fine-tuned: 4200 done, 5868 left
+VietOCR vgg_transformer fine-tuned: 4400 done, 5668 left
+VietOCR vgg_transformer fine-tuned: 4600 done, 5468 left
+VietOCR vgg_transformer fine-tuned: 4800 done, 5268 left
+VietOCR vgg_transformer fine-tuned: 5000 done, 5068 left
+VietOCR vgg_transformer fine-tuned: 5200 done, 4868 left
+VietOCR vgg_transformer fine-tuned: 5400 done, 4668 left
+VietOCR vgg_transformer fine-tuned: 5600 done, 4468 left
+VietOCR vgg_transformer fine-tuned: 5800 done, 4268 left
+VietOCR vgg_transformer fine-tuned: 6000 done, 4068 left
+VietOCR vgg_transformer fine-tuned: 6200 done, 3868 left
+VietOCR vgg_transformer fine-tuned: 6400 done, 3668 left
+VietOCR vgg_transformer fine-tuned: 6600 done, 3468 left
+VietOCR vgg_transformer fine-tuned: 6800 done, 3268 left
+VietOCR vgg_transformer fine-tuned: 7000 done, 3068 left
+VietOCR vgg_transformer fine-tuned: 7200 done, 2868 left
+VietOCR vgg_transformer fine-tuned: 7400 done, 2668 left
+VietOCR vgg_transformer fine-tuned: 7600 done, 2468 left
+VietOCR vgg_transformer fine-tuned: 7800 done, 2268 left
+VietOCR vgg_transformer fine-tuned: 8000 done, 2068 left
+VietOCR vgg_transformer fine-tuned: 8200 done, 1868 left
+VietOCR vgg_transformer fine-tuned: 8400 done, 1668 left
+VietOCR vgg_transformer fine-tuned: 8600 done, 1468 left
+VietOCR vgg_transformer fine-tuned: 8800 done, 1268 left
+VietOCR vgg_transformer fine-tuned: 9000 done, 1068 left
+VietOCR vgg_transformer fine-tuned: 9200 done, 868 left
+VietOCR vgg_transformer fine-tuned: 9400 done, 668 left
+VietOCR vgg_transformer fine-tuned: 9600 done, 468 left
+VietOCR vgg_transformer fine-tuned: 9800 done, 268 left
+VietOCR vgg_transformer fine-tuned: 10000 done, 68 left
+{
+  "mode": "recognition",
+  "meta": {
+    "model": "VietOCR vgg_transformer fine-tuned",
+    "items": 10068,
+    "ms_per_item": 67.65551146203583
+  },
+  "metrics": {
+    "samples": 10068,
+    "with_diacritics": {
+      "cer": 0.08417888012025554,
+      "wer": 0.18528018942383584,
+      "word_accuracy": 0.8265792610250298
+    },
+    "without_diacritics": {
+      "cer": 0.06850271111826918,
+      "wer": 0.14325177584846094,
+      "word_accuracy": 0.8688915375446961
+    },
+    "missing_predictions": 0
+  }
+}
+
+=== D0 PP-OCRv5 pre-trained detection === 2026-12-10T15:29:02
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\Ngoc Bao\.paddlex\official_models\PP-OCRv5_server_det`.[0m
+INFO: Could not find files for the given pattern(s).
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-paddle\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1210 15:29:16.443702 25456 onednn_context.cc:81] oneDNN v3.6.2
+PP-OCRv5_server_det: 200 done, 300 left
+PP-OCRv5_server_det: 400 done, 100 left
+{
+  "mode": "detection",
+  "meta": {
+    "model": "PP-OCRv5_server_det",
+    "items": 500,
+    "ms_per_item": 845.1510792001645
+  },
+  "metrics": {
+    "images": 500,
+    "gt_regions": 10068,
+    "pred_regions": 4830,
+    "detection": {
+      "precision": 0.6445134575569358,
+      "recall": 0.3091974572904251,
+      "hmean": 0.41790844408645456
+    },
+    "end_to_end": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "hmean": 0.0
+    },
+    "min_score": 0.0
+  }
+}
+
+=== R1 VietOCR pre-trained recognition === 2026-12-10T15:36:34
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py:3: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\torch\nn\modules\transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  warnings.warn(
+Model weight C:\Users\NGOCBA~1\AppData\Local\Temp\vgg_transformer.pth exsits. Ignore download!
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\predictor.py:20: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(weights, map_location=torch.device(device)))
+VietOCR vgg_transformer pre-trained: 200 done, 9868 left
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\translate.py:115: RuntimeWarning: invalid value encountered in divide
+  char_probs = np.sum(char_probs, axis=-1)/(char_probs>0).sum(-1)
+VietOCR vgg_transformer pre-trained: 400 done, 9668 left
+VietOCR vgg_transformer pre-trained: 600 done, 9468 left
+VietOCR vgg_transformer pre-trained: 800 done, 9268 left
+VietOCR vgg_transformer pre-trained: 1000 done, 9068 left
+VietOCR vgg_transformer pre-trained: 1200 done, 8868 left
+VietOCR vgg_transformer pre-trained: 1400 done, 8668 left
+VietOCR vgg_transformer pre-trained: 1600 done, 8468 left
+VietOCR vgg_transformer pre-trained: 1800 done, 8268 left
+VietOCR vgg_transformer pre-trained: 2000 done, 8068 left
+VietOCR vgg_transformer pre-trained: 2200 done, 7868 left
+VietOCR vgg_transformer pre-trained: 2400 done, 7668 left
+VietOCR vgg_transformer pre-trained: 2600 done, 7468 left
+VietOCR vgg_transformer pre-trained: 2800 done, 7268 left
+VietOCR vgg_transformer pre-trained: 3000 done, 7068 left
+VietOCR vgg_transformer pre-trained: 3200 done, 6868 left
+VietOCR vgg_transformer pre-trained: 3400 done, 6668 left
+VietOCR vgg_transformer pre-trained: 3600 done, 6468 left
+VietOCR vgg_transformer pre-trained: 3800 done, 6268 left
+VietOCR vgg_transformer pre-trained: 4000 done, 6068 left
+VietOCR vgg_transformer pre-trained: 4200 done, 5868 left
+VietOCR vgg_transformer pre-trained: 4400 done, 5668 left
+VietOCR vgg_transformer pre-trained: 4600 done, 5468 left
+VietOCR vgg_transformer pre-trained: 4800 done, 5268 left
+VietOCR vgg_transformer pre-trained: 5000 done, 5068 left
+VietOCR vgg_transformer pre-trained: 5200 done, 4868 left
+VietOCR vgg_transformer pre-trained: 5400 done, 4668 left
+VietOCR vgg_transformer pre-trained: 5600 done, 4468 left
+VietOCR vgg_transformer pre-trained: 5800 done, 4268 left
+VietOCR vgg_transformer pre-trained: 6000 done, 4068 left
+VietOCR vgg_transformer pre-trained: 6200 done, 3868 left
+VietOCR vgg_transformer pre-trained: 6400 done, 3668 left
+VietOCR vgg_transformer pre-trained: 6600 done, 3468 left
+VietOCR vgg_transformer pre-trained: 6800 done, 3268 left
+VietOCR vgg_transformer pre-trained: 7000 done, 3068 left
+VietOCR vgg_transformer pre-trained: 7200 done, 2868 left
+VietOCR vgg_transformer pre-trained: 7400 done, 2668 left
+VietOCR vgg_transformer pre-trained: 7600 done, 2468 left
+VietOCR vgg_transformer pre-trained: 7800 done, 2268 left
+VietOCR vgg_transformer pre-trained: 8000 done, 2068 left
+VietOCR vgg_transformer pre-trained: 8200 done, 1868 left
+VietOCR vgg_transformer pre-trained: 8400 done, 1668 left
+VietOCR vgg_transformer pre-trained: 8600 done, 1468 left
+VietOCR vgg_transformer pre-trained: 8800 done, 1268 left
+VietOCR vgg_transformer pre-trained: 9000 done, 1068 left
+VietOCR vgg_transformer pre-trained: 9200 done, 868 left
+VietOCR vgg_transformer pre-trained: 9400 done, 668 left
+VietOCR vgg_transformer pre-trained: 9600 done, 468 left
+VietOCR vgg_transformer pre-trained: 9800 done, 268 left
+VietOCR vgg_transformer pre-trained: 10000 done, 68 left
+{
+  "mode": "recognition",
+  "meta": {
+    "model": "VietOCR vgg_transformer pre-trained",
+    "items": 10068,
+    "ms_per_item": 56.589294378318954
+  },
+  "metrics": {
+    "samples": 10068,
+    "with_diacritics": {
+      "cer": 0.20846083642025018,
+      "wer": 0.39956590370955014,
+      "word_accuracy": 0.6114421930870083
+    },
+    "without_diacritics": {
+      "cer": 0.16717667901433403,
+      "wer": 0.2867008681925809,
+      "word_accuracy": 0.7246722288438617
+    },
+    "missing_predictions": 0
+  }
+}
+
+=== Test table === 2026-12-10T15:46:15
+# Kß║┐t quß║ú tr├¬n test
+
+| M├ú | Model | Precision % | Recall % | H-mean % | ms/ß║únh (CPU) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| D0 | PP-OCRv5_server_det | 64.45 | 30.92 | 41.79 | 845 |
+| D1 | E1 D1 + R3 | 93.33 | 74.26 | 82.71 | 1730 |
+| E1 | E1 D1 + R3 | 78.89 | 62.77 | 69.92 | 1730 |
+
+| M├ú | Model | CER % | WER % | ─É├║ng cß║ú tß╗½ % | CER bß╗Å dß║Ñu % | ms/crop (CPU) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| R1 | VietOCR vgg_transformer pre-trained | 20.85 | 39.96 | 61.14 | 16.72 | 57 |
+| R3 | VietOCR vgg_transformer fine-tuned | 8.42 | 18.53 | 82.66 | 6.85 | 68 |
+
+
+=== Summary ===
+Tests : OK in 0.1 min
+Prepare test split : OK in 0.5 min
+E1 end to end (D1 + R3) : OK in 15 min
+R3 recognition on test crops : OK in 11.5 min
+D0 PP-OCRv5 pre-trained detection : OK in 7.5 min
+R1 VietOCR pre-trained recognition : OK in 9.7 min
+Test table : OK in 0 min
+Finished: 2026-12-10T15:46:16

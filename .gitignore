@@ -1,0 +1,33 @@
+# Data: VinText must never be committed or redistributed
+data/
+labels/
+train_images/
+test_image/
+unseen_test_images/
+general_dict.txt
+vn_dictionary.txt
+
+# Weights and experiment output
+weights/
+runs/
+mlruns/
+*.pt
+*.pth
+*.onnx
+*.pdparams
+
+# Secrets
+.env
+.env.*
+
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest_tmp/
+.ruff_cache/
+
+# Local logs
+reports/env_report.txt

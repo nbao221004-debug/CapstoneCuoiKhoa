@@ -1,0 +1,14 @@
+{
+  "splits": {
+    "test": {
+      "detection_regions": 12253,
+      "images": 500,
+      "images_with_exif_rotation": 0,
+      "recognition_bad_text_skipped": 18,
+      "recognition_crops": 10068,
+      "regions": 12253,
+      "regions_ignored": 2167
+    }
+  },
+  "test_included": true
+}

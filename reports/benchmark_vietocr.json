@@ -1,0 +1,13 @@
+{
+  "model": "vgg_transformer",
+  "batch_size": 32,
+  "seconds_per_iter": 1.0434428400003526,
+  "iters_per_epoch": 805.09375,
+  "epochs": 10,
+  "eta_hours_without_validation": 2.333525858240372,
+  "labels": {
+    "kept": 25763,
+    "dropped": 2,
+    "unknown_chars": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "mode": "e2e",
+  "meta": {
+    "model": "E1 D1 + R3",
+    "items": 300,
+    "ms_per_item": 1740.5945393324753
+  },
+  "metrics": {
+    "images": 300,
+    "gt_regions": 7199,
+    "pred_regions": 7541,
+    "detection": {
+      "precision": 0.7510940193608274,
+      "recall": 0.7867759411029309,
+      "hmean": 0.7685210312075982
+    },
+    "end_to_end": {
+      "precision": 0.5938204482164169,
+      "recall": 0.6220308376163356,
+      "hmean": 0.6075983717774762
+    },
+    "min_score": 0.25
+  }
+}

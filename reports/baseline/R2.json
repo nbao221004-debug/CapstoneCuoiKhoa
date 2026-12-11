@@ -1,0 +1,22 @@
+{
+  "mode": "recognition",
+  "meta": {
+    "model": "latin_PP-OCRv5_mobile_rec",
+    "items": 7199,
+    "ms_per_item": 342.45219381843077
+  },
+  "metrics": {
+    "samples": 7199,
+    "with_diacritics": {
+      "cer": 0.2201103160405486,
+      "wer": 0.5819114995144957,
+      "word_accuracy": 0.4300597305181275
+    },
+    "without_diacritics": {
+      "cer": 0.10457662492546213,
+      "wer": 0.25384935497295047,
+      "word_accuracy": 0.758577580219475
+    },
+    "missing_predictions": 0
+  }
+}

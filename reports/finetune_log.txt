@@ -1,0 +1,471 @@
+﻿
+Started: 2026-11-03T20:59:19
+
+=== Tests === 2026-11-03T20:59:19
+........................................................................ [ 63%]
+..........................................                               [100%]
+114 passed in 1.34s
+
+=== Separate processed images from data\raw === 2026-11-03T20:59:21
+{'checked': 1500, 'replaced': 1484}
+
+=== Train R3 VietOCR === 2026-11-03T20:59:29
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py:3: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+train: {'kept': 25763, 'dropped': 2, 'unknown_chars': 1}
+val: {'kept': 7199, 'dropped': 0, 'unknown_chars': 0}
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\torch\nn\modules\transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  warnings.warn(
+Model weight C:\Users\NGOCBA~1\AppData\Local\Temp\vgg_transformer.pth exsits. Ignore download!
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\model\trainer.py:278: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(filename, map_location=torch.device(self.device))
+train_vintext exists. Remove folder if you want to create new dataset
+System.Management.Automation.RemoteException
+System.Management.Automation.RemoteException
+Created dataset with 7198 samples
+System.Management.Automation.RemoteException
+iter: 000100 - train loss: 0.884 - lr: 2.30e-05 - load time: 2.69 - gpu time: 83.30
+iter: 000200 - train loss: 0.754 - lr: 5.43e-05 - load time: 2.80 - gpu time: 105.03
+iter: 000300 - train loss: 0.740 - lr: 1.01e-04 - load time: 3.22 - gpu time: 123.28
+iter: 000400 - train loss: 0.728 - lr: 1.56e-04 - load time: 3.13 - gpu time: 121.03
+iter: 000500 - train loss: 0.704 - lr: 2.11e-04 - load time: 3.24 - gpu time: 132.08
+iter: 000600 - train loss: 0.709 - lr: 2.58e-04 - load time: 2.84 - gpu time: 119.96
+iter: 000700 - train loss: 0.723 - lr: 2.89e-04 - load time: 2.95 - gpu time: 124.22
+iter: 000800 - train loss: 0.700 - lr: 3.00e-04 - load time: 2.77 - gpu time: 117.13
+iter: 000900 - train loss: 0.696 - lr: 3.00e-04 - load time: 6.30 - gpu time: 273.06
+iter: 001000 - train loss: 0.691 - lr: 2.99e-04 - load time: 5.38 - gpu time: 206.12
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\translate.py:115: RuntimeWarning: invalid value encountered in divide
+  char_probs = np.sum(char_probs, axis=-1)/(char_probs>0).sum(-1)
+iter: 001000 - valid loss: 0.687 - acc full seq: 0.7495 - acc per char: 0.8473
+iter: 001100 - train loss: 0.686 - lr: 2.99e-04 - load time: 5.58 - gpu time: 178.01
+iter: 001200 - train loss: 0.689 - lr: 2.98e-04 - load time: 3.97 - gpu time: 151.11
+iter: 001300 - train loss: 0.680 - lr: 2.96e-04 - load time: 4.23 - gpu time: 183.71
+iter: 001400 - train loss: 0.690 - lr: 2.95e-04 - load time: 3.27 - gpu time: 179.45
+iter: 001500 - train loss: 0.674 - lr: 2.93e-04 - load time: 3.81 - gpu time: 166.83
+iter: 001600 - train loss: 0.656 - lr: 2.91e-04 - load time: 4.51 - gpu time: 190.41
+iter: 001700 - train loss: 0.651 - lr: 2.89e-04 - load time: 2.38 - gpu time: 162.81
+iter: 001800 - train loss: 0.649 - lr: 2.86e-04 - load time: 5.68 - gpu time: 188.86
+iter: 001900 - train loss: 0.660 - lr: 2.83e-04 - load time: 4.07 - gpu time: 176.59
+iter: 002000 - train loss: 0.650 - lr: 2.80e-04 - load time: 4.78 - gpu time: 198.91
+iter: 002000 - valid loss: 0.662 - acc full seq: 0.7654 - acc per char: 0.8712
+iter: 002100 - train loss: 0.660 - lr: 2.76e-04 - load time: 3.70 - gpu time: 177.52
+iter: 002200 - train loss: 0.650 - lr: 2.73e-04 - load time: 5.29 - gpu time: 161.27
+iter: 002300 - train loss: 0.665 - lr: 2.69e-04 - load time: 4.97 - gpu time: 175.77
+iter: 002400 - train loss: 0.654 - lr: 2.65e-04 - load time: 5.07 - gpu time: 148.09
+iter: 002500 - train loss: 0.630 - lr: 2.61e-04 - load time: 4.13 - gpu time: 168.58
+iter: 002600 - train loss: 0.629 - lr: 2.56e-04 - load time: 4.57 - gpu time: 170.51
+iter: 002700 - train loss: 0.639 - lr: 2.51e-04 - load time: 3.26 - gpu time: 167.58
+iter: 002800 - train loss: 0.638 - lr: 2.46e-04 - load time: 5.08 - gpu time: 179.81
+iter: 002900 - train loss: 0.624 - lr: 2.41e-04 - load time: 3.43 - gpu time: 188.14
+iter: 003000 - train loss: 0.626 - lr: 2.36e-04 - load time: 4.63 - gpu time: 171.43
+iter: 003000 - valid loss: 0.649 - acc full seq: 0.7798 - acc per char: 0.8726
+iter: 003100 - train loss: 0.639 - lr: 2.31e-04 - load time: 5.13 - gpu time: 166.03
+iter: 003200 - train loss: 0.619 - lr: 2.25e-04 - load time: 4.79 - gpu time: 165.67
+iter: 003300 - train loss: 0.609 - lr: 2.19e-04 - load time: 3.13 - gpu time: 166.85
+iter: 003400 - train loss: 0.611 - lr: 2.13e-04 - load time: 5.28 - gpu time: 172.36
+iter: 003500 - train loss: 0.609 - lr: 2.07e-04 - load time: 5.09 - gpu time: 167.39
+iter: 003600 - train loss: 0.597 - lr: 2.01e-04 - load time: 4.69 - gpu time: 180.21
+iter: 003700 - train loss: 0.617 - lr: 1.95e-04 - load time: 3.33 - gpu time: 148.91
+iter: 003800 - train loss: 0.600 - lr: 1.89e-04 - load time: 4.27 - gpu time: 149.38
+iter: 003900 - train loss: 0.604 - lr: 1.82e-04 - load time: 4.20 - gpu time: 167.03
+iter: 004000 - train loss: 0.605 - lr: 1.76e-04 - load time: 2.81 - gpu time: 154.14
+iter: 004000 - valid loss: 0.633 - acc full seq: 0.8115 - acc per char: 0.8950
+iter: 004100 - train loss: 0.587 - lr: 1.70e-04 - load time: 3.08 - gpu time: 164.37
+iter: 004200 - train loss: 0.602 - lr: 1.63e-04 - load time: 2.90 - gpu time: 164.86
+iter: 004300 - train loss: 0.589 - lr: 1.56e-04 - load time: 3.33 - gpu time: 172.22
+iter: 004400 - train loss: 0.588 - lr: 1.50e-04 - load time: 3.95 - gpu time: 162.10
+iter: 004500 - train loss: 0.586 - lr: 1.43e-04 - load time: 4.30 - gpu time: 160.25
+iter: 004600 - train loss: 0.588 - lr: 1.37e-04 - load time: 3.84 - gpu time: 164.25
+iter: 004700 - train loss: 0.594 - lr: 1.30e-04 - load time: 3.66 - gpu time: 149.55
+iter: 004800 - train loss: 0.588 - lr: 1.24e-04 - load time: 3.48 - gpu time: 163.59
+iter: 004900 - train loss: 0.579 - lr: 1.17e-04 - load time: 3.73 - gpu time: 172.53
+iter: 005000 - train loss: 0.578 - lr: 1.11e-04 - load time: 4.06 - gpu time: 178.66
+iter: 005000 - valid loss: 0.630 - acc full seq: 0.8209 - acc per char: 0.8984
+iter: 005100 - train loss: 0.591 - lr: 1.05e-04 - load time: 6.08 - gpu time: 168.50
+iter: 005200 - train loss: 0.579 - lr: 9.86e-05 - load time: 5.36 - gpu time: 179.40
+iter: 005300 - train loss: 0.565 - lr: 9.25e-05 - load time: 3.72 - gpu time: 153.40
+iter: 005400 - train loss: 0.557 - lr: 8.65e-05 - load time: 3.92 - gpu time: 183.10
+iter: 005500 - train loss: 0.570 - lr: 8.07e-05 - load time: 3.89 - gpu time: 188.76
+iter: 005600 - train loss: 0.563 - lr: 7.49e-05 - load time: 4.58 - gpu time: 176.31
+iter: 005700 - train loss: 0.559 - lr: 6.94e-05 - load time: 4.06 - gpu time: 160.17
+iter: 005800 - train loss: 0.563 - lr: 6.39e-05 - load time: 4.42 - gpu time: 178.41
+iter: 005900 - train loss: 0.566 - lr: 5.86e-05 - load time: 3.34 - gpu time: 166.45
+iter: 006000 - train loss: 0.567 - lr: 5.35e-05 - load time: 4.08 - gpu time: 189.62
+iter: 006000 - valid loss: 0.631 - acc full seq: 0.8160 - acc per char: 0.8957
+iter: 006100 - train loss: 0.563 - lr: 4.86e-05 - load time: 2.82 - gpu time: 206.23
+iter: 006200 - train loss: 0.556 - lr: 4.39e-05 - load time: 3.72 - gpu time: 167.11
+iter: 006300 - train loss: 0.553 - lr: 3.94e-05 - load time: 4.43 - gpu time: 163.54
+iter: 006400 - train loss: 0.548 - lr: 3.51e-05 - load time: 4.38 - gpu time: 183.55
+iter: 006500 - train loss: 0.552 - lr: 3.10e-05 - load time: 4.77 - gpu time: 164.94
+iter: 006600 - train loss: 0.561 - lr: 2.71e-05 - load time: 4.28 - gpu time: 178.09
+iter: 006700 - train loss: 0.573 - lr: 2.35e-05 - load time: 3.78 - gpu time: 164.07
+iter: 006800 - train loss: 0.542 - lr: 2.01e-05 - load time: 4.96 - gpu time: 186.92
+iter: 006900 - train loss: 0.557 - lr: 1.69e-05 - load time: 4.66 - gpu time: 169.63
+iter: 007000 - train loss: 0.541 - lr: 1.40e-05 - load time: 3.95 - gpu time: 148.10
+iter: 007000 - valid loss: 0.620 - acc full seq: 0.8313 - acc per char: 0.9060
+iter: 007100 - train loss: 0.556 - lr: 1.14e-05 - load time: 4.31 - gpu time: 156.15
+iter: 007200 - train loss: 0.556 - lr: 9.02e-06 - load time: 5.07 - gpu time: 187.26
+iter: 007300 - train loss: 0.544 - lr: 6.92e-06 - load time: 5.19 - gpu time: 165.34
+iter: 007400 - train loss: 0.549 - lr: 5.10e-06 - load time: 3.88 - gpu time: 154.74
+iter: 007500 - train loss: 0.548 - lr: 3.54e-06 - load time: 3.91 - gpu time: 160.77
+iter: 007600 - train loss: 0.541 - lr: 2.27e-06 - load time: 3.03 - gpu time: 149.93
+iter: 007700 - train loss: 0.546 - lr: 1.28e-06 - load time: 5.23 - gpu time: 189.85
+iter: 007800 - train loss: 0.559 - lr: 5.66e-07 - load time: 3.04 - gpu time: 162.80
+iter: 007900 - train loss: 0.558 - lr: 1.41e-07 - load time: 4.59 - gpu time: 173.16
+iter: 008000 - train loss: 0.549 - lr: 1.21e-09 - load time: 4.51 - gpu time: 156.45
+iter: 008000 - valid loss: 0.618 - acc full seq: 0.8313 - acc per char: 0.9092
+
+=== Score R3 on validation === 2026-11-04T01:07:59
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\gdown\__init__.py:3: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\torch\nn\modules\transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  warnings.warn(
+D:\MLandDL\VinTextCybersoft\vietnamese-ocr\.venv-torch\Lib\site-packages\vietocr\tool\predictor.py:20: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(weights, map_location=torch.device(device)))
+VietOCR vgg_transformer fine-tuned: 200 done, 6999 left
+VietOCR vgg_transformer fine-tuned: 400 done, 6799 left
+VietOCR vgg_transformer fine-tuned: 600 done, 6599 left
+VietOCR vgg_transformer fine-tuned: 800 done, 6399 left
+VietOCR vgg_transformer fine-tuned: 1000 done, 6199 left
+VietOCR vgg_transformer fine-tuned: 1200 done, 5999 left
+VietOCR vgg_transformer fine-tuned: 1400 done, 5799 left
+VietOCR vgg_transformer fine-tuned: 1600 done, 5599 left
+VietOCR vgg_transformer fine-tuned: 1800 done, 5399 left
+VietOCR vgg_transformer fine-tuned: 2000 done, 5199 left
+VietOCR vgg_transformer fine-tuned: 2200 done, 4999 left
+VietOCR vgg_transformer fine-tuned: 2400 done, 4799 left
+VietOCR vgg_transformer fine-tuned: 2600 done, 4599 left
+VietOCR vgg_transformer fine-tuned: 2800 done, 4399 left
+VietOCR vgg_transformer fine-tuned: 3000 done, 4199 left
+VietOCR vgg_transformer fine-tuned: 3200 done, 3999 left
+VietOCR vgg_transformer fine-tuned: 3400 done, 3799 left
+VietOCR vgg_transformer fine-tuned: 3600 done, 3599 left
+VietOCR vgg_transformer fine-tuned: 3800 done, 3399 left
+VietOCR vgg_transformer fine-tuned: 4000 done, 3199 left
+VietOCR vgg_transformer fine-tuned: 4200 done, 2999 left
+VietOCR vgg_transformer fine-tuned: 4400 done, 2799 left
+VietOCR vgg_transformer fine-tuned: 4600 done, 2599 left
+VietOCR vgg_transformer fine-tuned: 4800 done, 2399 left
+VietOCR vgg_transformer fine-tuned: 5000 done, 2199 left
+VietOCR vgg_transformer fine-tuned: 5200 done, 1999 left
+VietOCR vgg_transformer fine-tuned: 5400 done, 1799 left
+VietOCR vgg_transformer fine-tuned: 5600 done, 1599 left
+VietOCR vgg_transformer fine-tuned: 5800 done, 1399 left
+VietOCR vgg_transformer fine-tuned: 6000 done, 1199 left
+VietOCR vgg_transformer fine-tuned: 6200 done, 999 left
+VietOCR vgg_transformer fine-tuned: 6400 done, 799 left
+VietOCR vgg_transformer fine-tuned: 6600 done, 599 left
+VietOCR vgg_transformer fine-tuned: 6800 done, 399 left
+VietOCR vgg_transformer fine-tuned: 7000 done, 199 left
+{
+  "mode": "recognition",
+  "meta": {
+    "model": "VietOCR vgg_transformer fine-tuned",
+    "items": 7199,
+    "ms_per_item": 64.04763471281339
+  },
+  "metrics": {
+    "samples": 7199,
+    "with_diacritics": {
+      "cer": 0.08974358974358974,
+      "wer": 0.19114995144957692,
+      "word_accuracy": 0.8171968328934575
+    },
+    "without_diacritics": {
+      "cer": 0.07017740011926059,
+      "wer": 0.13940907199334165,
+      "word_accuracy": 0.8690095846645367
+    },
+    "missing_predictions": 0
+  }
+}
+
+=== Train D1 YOLO11n-obb === 2026-11-04T01:15:54
+New https://pypi.org/project/ultralytics/8.4.201 available ≡ƒÿâ Update with 'pip install -U ultralytics'
+Ultralytics 8.3.100 ≡ƒÜÇ Python-3.11.18 torch-2.5.1+cpu CPU (AMD Ryzen AI 7 H 350 w/ Radeon 860M)
+[34m[1mengine\trainer: [0mtask=obb, mode=train, model=D:\MLandDL\VinTextCybersoft\vietnamese-ocr\weights\yolo11n-obb.pt, data=D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\dataset.yaml, epochs=50, time=None, patience=100, batch=4, imgsz=1024, save=True, save_period=5, cache=False, device=cpu, workers=0, project=D:\MLandDL\VinTextCybersoft\vietnamese-ocr\runs, name=D1, exist_ok=True, pretrained=True, optimizer=auto, verbose=True, seed=0, deterministic=True, single_cls=False, rect=False, cos_lr=False, close_mosaic=10, resume=False, amp=True, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=False, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=None, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=5.0, translate=0.1, scale=0.3, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.0, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=D:\MLandDL\VinTextCybersoft\vietnamese-ocr\runs\D1
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      6640  ultralytics.nn.modules.block.C3k2            [32, 64, 1, False, 0.25]      
+  3                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+  4                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  5                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  6                  -1  1     87040  ultralytics.nn.modules.block.C3k2            [128, 128, 1, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]                 
+ 10                  -1  1    249728  ultralytics.nn.modules.block.C2PSA           [256, 256, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    111296  ultralytics.nn.modules.block.C3k2            [384, 128, 1, False]          
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1     32096  ultralytics.nn.modules.block.C3k2            [256, 64, 1, False]           
+ 17                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1     86720  ultralytics.nn.modules.block.C3k2            [192, 128, 1, False]          
+ 20                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 23        [16, 19, 22]  1    502534  ultralytics.nn.modules.head.OBB              [1, 1, [64, 128, 256]]        
+YOLO11n-obb summary: 196 layers, 2,661,702 parameters, 2,661,686 gradients, 6.7 GFLOPs
+
+Transferred 535/541 items from pretrained weights
+Freezing layer 'model.23.dfl.conv.weight'
+System.Management.Automation.RemoteException
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0101.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0111.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0173.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0235.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0243.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0294.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0305.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0413.jpg: 1 duplicate labels removed
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0482.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0500.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0577.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0666.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0676.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0698.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0708.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0714.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0716.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0738.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0852.jpg: 1 duplicate labels removed
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0878.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0908.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im0969.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im1014.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im1063.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im1081.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im1085.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im1131.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im1134.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\train\im1194.jpg: corrupt JPEG restored and saved
+[34m[1mtrain: [0mNew cache created: D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\labels\train.cache
+[34m[1malbumentations: [0mImageCompression.__init__() got an unexpected keyword argument 'quality_range'
+System.Management.Automation.RemoteException
+[34m[1mval: [0mWARNING ΓÜá∩╕Å D:\MLandDL\VinTextCybersoft\vietnamese-ocr\data\processed\yolo_obb\images\val\im1238.jpg: corrupt JPEG restored and saved
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and 'momentum=0.937' and determining best 'optimizer', 'lr0' and 'momentum' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.002, momentum=0.9) with parameter groups 87 weight(decay=0.0), 97 weight(decay=0.0005), 96 bias(decay=0.0)
+Image sizes 1024 train, 1024 val
+Using 0 dataloader workers
+Logging results to [1mD:\MLandDL\VinTextCybersoft\vietnamese-ocr\runs\D1[0m
+Starting training for 50 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+Closing dataloader mosaic
+[34m[1malbumentations: [0mImageCompression.__init__() got an unexpected keyword argument 'quality_range'
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+System.Management.Automation.RemoteException
+System.Management.Automation.RemoteException
+                   all        300       8733      0.862      0.694      0.786      0.602
+
+50 epochs completed in 12.783 hours.
+Optimizer stripped from D:\MLandDL\VinTextCybersoft\vietnamese-ocr\runs\D1\weights\last.pt, 5.9MB
+Optimizer stripped from D:\MLandDL\VinTextCybersoft\vietnamese-ocr\runs\D1\weights\best.pt, 5.9MB
+
+Validating D:\MLandDL\VinTextCybersoft\vietnamese-ocr\runs\D1\weights\best.pt...
+Ultralytics 8.3.100 ≡ƒÜÇ Python-3.11.18 torch-2.5.1+cpu CPU (AMD Ryzen AI 7 H 350 w/ Radeon 860M)
+YOLO11n-obb summary (fused): 109 layers, 2,653,918 parameters, 0 gradients, 6.6 GFLOPs
+System.Management.Automation.RemoteException
+                   all        300       8733      0.863      0.693      0.786      0.603
+Speed: 2.2ms preprocess, 103.8ms inference, 0.0ms loss, 29.5ms postprocess per image
+
+=== Score D1 on validation === 2026-11-04T14:03:59
+YOLO11n-obb fine-tuned: 200 done, 100 left
+{
+  "mode": "detection",
+  "meta": {
+    "model": "YOLO11n-obb fine-tuned",
+    "items": 300,
+    "ms_per_item": 122.62154299921046
+  },
+  "metrics": {
+    "images": 300,
+    "gt_regions": 7199,
+    "pred_regions": 7541,
+    "detection": {
+      "precision": 0.7510940193608274,
+      "recall": 0.7867759411029309,
+      "hmean": 0.7685210312075982
+    },
+    "end_to_end": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "hmean": 0.0
+    },
+    "min_score": 0.25
+  }
+}
+
+=== Fine-tune table === 2026-11-04T14:04:50
+# Baseline tr├¬n validation
+
+| M├ú | Model | Precision % | Recall % | H-mean % | ms/ß║únh (CPU) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| D1 | YOLO11n-obb fine-tuned | 75.11 | 78.68 | 76.85 | 123 |
+
+| M├ú | Model | CER % | WER % | ─É├║ng cß║ú tß╗½ % | CER bß╗Å dß║Ñu % | ms/crop (CPU) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| R3 | VietOCR vgg_transformer fine-tuned | 8.97 | 19.11 | 81.72 | 7.02 | 64 |
+
+
+=== Summary ===
+Tests : OK in 0 min
+Separate processed images from data\raw : OK in 0.1 min
+Train R3 VietOCR : OK in 248.5 min
+Score R3 on validation : OK in 7.9 min
+Train D1 YOLO11n-obb : OK in 768.1 min
+Score D1 on validation : OK in 0.8 min
+Fine-tune table : OK in 0 min
+Finished: 2026-11-04T14:04:50

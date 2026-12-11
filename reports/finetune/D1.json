@@ -1,0 +1,24 @@
+{
+  "mode": "detection",
+  "meta": {
+    "model": "YOLO11n-obb fine-tuned",
+    "items": 300,
+    "ms_per_item": 122.62154299921046
+  },
+  "metrics": {
+    "images": 300,
+    "gt_regions": 7199,
+    "pred_regions": 7541,
+    "detection": {
+      "precision": 0.7510940193608274,
+      "recall": 0.7867759411029309,
+      "hmean": 0.7685210312075982
+    },
+    "end_to_end": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "hmean": 0.0
+    },
+    "min_score": 0.25
+  }
+}
